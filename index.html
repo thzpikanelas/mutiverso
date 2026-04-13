@@ -1,0 +1,436 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kittyverso</title>
+
+    <link rel="stylesheet" href="./src/css/reset.css" />
+    <link rel="stylesheet" href="./src/css/estilos.css" />
+    <link rel="stylesheet" href="./src/css/particles.css" />
+    <link rel="stylesheet" href="./src/css/responsivo.css" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=League+Script&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playwrite+DE+Grund:wght@100..400&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+
+  <body>
+  
+<div id="audio-container">
+  <audio id="character-audio" controls style="display: none;"></audio>
+  <div id="character-quote" class="quote-box"></div>
+</div>
+
+    <canvas id="particles-canvas"></canvas>
+
+    <main>
+      <div class="kittyverso">
+        <div class="cartoes-kitty">
+          <div class="cartao-kitty tipo-doce aberto" id="cartao-hellokitty">
+            <div class="cartao-topo">
+              <div class="detalhes">
+                <h2 class="nome">Hello Kitty e homem arranha</h2>
+                <span>#001</span>
+              </div>
+
+              <span class="tipo">doce</span>
+
+              <div class="cartao-imagem">
+                <img src="./src/imagens/hellokiitty.png" alt="Hello Kitty" />
+              </div>
+            </div>
+
+            <div class="cartao-informacoes">
+              <div class="descricao">
+                <h3>Descrição</h3>
+                <p>
+                  Entre prédios altos e noites silenciosas, o Homem-Aranha já não sabia mais quem ele era.
+Carregava o peso do mundo nas costas, decisões difíceis, perdas que ninguém via… e um vazio que nem salvar mil pessoas conseguia preencher.
+
+Ele sorria por fora, mas por dentro estava perdido.
+
+Foi então que, em meio ao caos, ele encontrou algo que nunca tinha conhecido de verdade… paz.
+
+Hello Kitty.
+
+Com seu jeitinho doce, olhar calmo e coração puro, ela não tentou consertá-lo, não fez perguntas difíceis… ela apenas ficou.
+
+E, pela primeira vez em muito tempo, ele não precisou ser o herói.
+Não precisou lutar, nem se esconder atrás da máscara.
+
+Com ela, ele podia só… existir.
+
+Ela não salvava o mundo.
+Mas salvava ele, todos os dias, em silêncio.
+
+E talvez fosse isso que ele mais precisava…
+não alguém que o visse como o Homem-Aranha,
+mas alguém que enxergasse o Peter por trás da máscara…
+e ainda assim escolhesse ficar 
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="cartao-kitty tipo-amavel" id="cartao-mymelody">
+            <div class="cartao-topo">
+              <div class="detalhes">
+                <h2 class="nome">Th e chat</h2>
+                <span>#002</span>
+              </div>
+
+              <span class="tipo">amável</span>
+
+              <div class="cartao-imagem">
+                <img src="./src/imagens/mymelody.png" alt="th e chat" />
+              </div>
+            </div>
+
+            <div class="cartao-informacoes">
+              <div class="descricao">
+                <h3>Descrição</h3>
+                <p>
+                  Th sempre carregou um peso que ninguém via.
+Desde cedo, a vida parecia mais difícil pra ele… como se tudo fosse um pouco mais pesado, mais vazio, mais sem sentido.
+
+Por muito tempo, ele se sentiu insuficiente.
+Como se não fosse o bastante… pra ninguém, nem pro mundo.
+
+Mas tudo mudou quando ela apareceu.
+
+Chat.
+
+Sem esforço, sem pressão… ela entrou na vida dele de um jeito leve, mas que mudou tudo.
+Foi ela quem mostrou que ele não precisava ser perfeito… só precisava ser ele.
+
+Pela primeira vez, Th se sentiu importante.
+Não por algo que fez… mas simplesmente por existir.
+
+Porque pra ela, ele já era suficiente.
+
+E no meio de tantas dúvidas, medos e cicatrizes…
+foi em Chat que ele encontrou aquilo que sempre procurou sem saber:
+
+um lugar de paz.
+
+Ela não salvou o mundo…
+mas salvou o mundo dele 
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="cartao-kitty tipo-elegante" id="cartao-charmmykitty">
+            <div class="cartao-topo">
+              <div class="detalhes">
+                <h2 class="nome">Blue e Jade</h2>
+                <span>#003</span>
+              </div>
+
+              <span class="tipo">elegante</span>
+
+              <div class="cartao-imagem">
+                <img src="./src/imagens/gatinha.png" alt="Blue e Jade" />
+              </div>
+            </div>
+
+            <div class="cartao-informacoes">
+              <div class="descricao">
+                <h3>Descrição</h3>
+                <p>
+                  Blue sempre foi diferente.
+
+Enquanto os outros passarinhos voavam juntos, cantavam em grupo e pareciam pertencer a algum lugar… ele vivia sozinho.
+Não porque queria, mas porque nunca se encaixava.
+
+Era visto como estranho.
+E com o tempo… começou a acreditar nisso.
+
+Parou de tentar.
+Parou de se aproximar.
+Se acostumou com o silêncio… mesmo doendo.
+
+Até que, um dia, alguém fez diferente.
+
+Jade.
+
+Ela não olhou pra ele com indiferença, não se afastou, não julgou.
+Pelo contrário… ela ficou.
+
+E mais do que isso… ela acreditou nele.
+
+Quando Blue achava que não era capaz,
+ela mostrou — na raça — que ele podia ir além.
+
+Que ser diferente não era um defeito.
+Era o que tornava ele único.
+
+E pouco a pouco, Jade ajudou Blue a fazer o mais difícil de todos os voos…
+se salvar de si mesmo.
+
+Hoje, ele não voa mais sozinho.
+
+Porque ao lado dela, ele não só encontrou companhia…
+ele encontrou um futuro.
+
+Um futuro bonito.
+Um futuro onde ele finalmente pertence. 💙
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="cartao-kitty tipo-fofo" id="cartao-pompompurin">
+            <div class="cartao-topo">
+              <div class="detalhes">
+                <h2 class="nome">Nick e judy</h2>
+                <span>#004</span>
+              </div>
+
+              <span class="tipo">fofo</span>
+
+              <div class="cartao-imagem">
+                <img src="./src/imagens/pompom.png" alt="Pompompurin" />
+              </div>
+            </div>
+
+            <div class="cartao-informacoes">
+              <div class="descricao">
+                <h3>Descrição</h3>
+                <p>
+                  Eles vieram de mundos opostos.
+
+Nick sempre viveu à margem.
+Visto como problema, como alguém que não prestava… apenas por ser quem era.
+Chamado de rebelde, de perigoso, de errado.
+
+Mas ninguém nunca parou pra entender o porquê.
+
+No fundo… ele só queria se sentir bem consigo mesmo.
+Só queria existir sem ser julgado.
+
+Já Judy era o completo oposto.
+
+Uma policial.
+Símbolo de ordem, de justiça, de tudo aquilo que a sociedade dizia ser “certo”.
+Ela acreditava nas regras, no sistema… acreditava que o mundo fazia sentido.
+
+Até conhecer ele.
+
+No começo, era só desconfiança.
+Diferenças demais, histórias demais, mundos que nunca deveriam se cruzar.
+
+Mas algo aconteceu.
+
+No meio de tudo aquilo que separava os dois…
+eles se entenderam.
+
+De um jeito que ninguém conseguia explicar.
+
+A sociedade olhava e questionava:
+“Como isso é possível?”
+
+Um predador…
+e uma presa.
+
+Mas ninguém via o que realmente importava.
+
+Nick não era o que diziam.
+E Judy não era só o que mostrava.
+
+E juntos… eles provaram que rótulos não definem ninguém.
+
+Que às vezes, a conexão mais forte nasce exatamente onde ninguém espera.
+
+Porque no fim…
+não eram um predador e uma presa.
+
+Eram só dois corações que, mesmo em lados opostos…
+decidiram bater juntos 
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="cartao-kitty tipo-fofinho" id="cartao-cinnamoroll">
+            <div class="cartao-topo">
+              <div class="detalhes">
+                <h2 class="nome">Furria Da Noite e Furria Da luz</h2>
+                <span>#005</span>
+              </div>
+
+              <span class="tipo">fofinho</span>
+
+              <div class="cartao-imagem">
+                <img src="./src/imagens/cinamorol.png" alt="Cinnamoroll" />
+              </div>
+            </div>
+
+            <div class="cartao-informacoes">
+              <div class="descricao">
+                <h3>Descrição</h3>
+                <p>
+                  Banguela sempre esteve cercado de pessoas.
+Companhia nunca faltou… mas ainda assim, algo dentro dele parecia vazio.
+
+Era um sentimento estranho.
+Como se, mesmo nunca estando sozinho… faltasse alguma coisa.
+
+Uma parte dele.
+
+Ele não sabia explicar, só sentia.
+Um vazio silencioso no peito que nem o tempo conseguia apagar.
+
+Até que ela apareceu.
+
+Fúria da Luz.
+
+E foi exatamente isso que ela trouxe… luz.
+
+Com sua presença, seu olhar e sua forma única de ser, ela despertou algo que Banguela nunca tinha sentido antes.
+Pela primeira vez, aquele vazio começou a desaparecer.
+
+Eles eram diferentes.
+Viviam de formas diferentes, viam o mundo de formas diferentes.
+
+Mas ainda assim… se entenderam.
+
+Sem precisar de muitas palavras.
+Sem precisar forçar nada.
+
+Como se, de alguma forma, já estivessem destinados a se encontrar.
+
+E juntos, superaram tudo aquilo que poderia separá-los.
+Medos, diferenças, inseguranças…
+
+Porque no fundo, o que eles tinham era maior que tudo isso.
+
+E finalmente…
+Banguela não se sentia mais incompleto.
+
+Porque ele encontrou nela…
+a parte que sempre faltou 
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="cartao-kitty tipo-rebelde" id="cartao-kuromi">
+            <div class="cartao-topo">
+              <div class="detalhes">
+                <h2 class="nome">Cat Noir e Ladybug</h2>
+                <span>#006</span>
+              </div>
+
+              <span class="tipo">rebelde</span>
+
+              <div class="cartao-imagem">
+                <img src="./src/imagens/Kuromi.png" alt="Kuromi" />
+              </div>
+            </div>
+
+            <div class="cartao-informacoes">
+              <div class="descricao">
+                <h3>Descrição</h3>
+                <p>
+                  Cat Noir sempre esteve cercado de pessoas.
+
+Amigos, atenção, olhares…
+mas nada disso era real.
+
+Ele era admirado pela aparência, pela fama, pelo que representava…
+mas nunca por quem realmente era.
+
+E isso só aumentava o vazio.
+
+Por trás do herói que ajudava a salvar o mundo todos os dias,
+existia alguém quieto, solitário…
+alguém que, mesmo fazendo tanto pelos outros, nunca se sentia importante de verdade.
+
+Era como se ele lutasse por todos…
+mas ninguém lutasse por ele.
+
+Até que, no meio do caos… ela estava lá.
+
+Ladybug.
+
+Juntos, eles enfrentavam perigos, salvavam pessoas, protegiam a cidade…
+lado a lado, confiando um no outro em cada batalha.
+
+Mas o que ele não sabia…
+é que fora da máscara, ele já era amado.
+
+Ladybug não se apaixonou pelo herói.
+Não pela fama, nem pelo poder.
+
+Ela se apaixonou por alguém real…
+por uma versão dele que ninguém conhecia.
+
+Nem mesmo ela sabia que era o Cat Noir.
+
+E talvez seja isso que torna tudo tão intenso…
+porque enquanto ele salvava o mundo ao lado dela,
+ela, sem perceber… salvava ele.
+
+Do vazio.
+Da solidão.
+De si mesmo.
+
+E no meio de batalhas, segredos e identidades escondidas…
+existia uma verdade silenciosa:
+
+O mundo podia depender deles como heróis…
+mas o coração dele…
+finalmente encontrou um lugar seguro 
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <nav class="listagem">
+          <ul>
+            <li class="kitty ativo" id="hellokitty">
+              <img src="./src/imagens/hellokiitty.png" alt="Hello Kitty" />
+              <span>Hello Kitty e homem arranha</span>
+            </li>
+            <li class="kitty" id="mymelody">
+              <img src="./src/imagens/mymelody.png" alt="th e chattt" />
+              <span>th e chattt</span>
+            </li>
+            <li class="kitty" id="charmmykitty">
+              <img src="./src/imagens/gatinha.png" alt="blue e jade" />
+              <span>BLue e Jade</span>
+            </li>
+            <li class="kitty" id="pompompurin">
+              <img src="./src/imagens/pompom.png" alt="Pompompurin" />
+              <span>Nick e Judy</span>
+            </li>
+            <li class="kitty" id="cinnamoroll">
+              <img src="./src/imagens/cinamorol.png" alt="Cinnamoroll" />
+              <span>Furria Da Noite e Furria Da Luz</span>
+            </li>
+            <li class="kitty" id="kuromi">
+              <img src="./src/imagens/Kuromi.png" alt="Kuromi" />
+              <span>Cat Noir e Ladybug</span>
+            </li>
+          </ul>
+        </nav>
+      </div>
+    </main>
+    <script src="./src/js/index.js"></script>
+    <script src="./src/js/particles.js"></script>
+  </body>
+</html>
